@@ -1,0 +1,9 @@
+torch>=1.13.0
+pytorch-lightning>=1.8.0
+numpy
+pandas
+matplotlib
+scikit-learn
+einops
+mamba_ssm
+tqdm
